@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8625.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "80% RAYON/VISCOSE/VISCOSA\n20% NYLON/POLYAMIDE/NAILON\nS\nHAND WASH SEPARATELY\nIN COLD WATER\nDO NOT BLEACH\nLAY FLAT DO DRY\nIRON ON LOWEST\nSETTING AS NEEDED",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Rayon",
+          "pct": 80
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 20
+        }
+      ],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 2.97,
+      "breakdown": {
+        "materials": 2.45,
+        "manufacturing": 0.18,
+        "washing": 0.18,
+        "drying": 0,
+        "ironing": 0.18,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

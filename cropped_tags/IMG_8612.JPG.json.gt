@@ -1,0 +1,16 @@
+{
+  "file": "cropped_tags/IMG_8612.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MADE IN VIETNAM\nFABRIQUÉ AU VIETNAM\nHECHO EN VIETNAM",
+      "country": "Vietnam",
+      "materials": [],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

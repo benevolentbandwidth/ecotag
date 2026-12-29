@@ -1,0 +1,25 @@
+{
+  "file": "cropped_tags/IMG_8617.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "70% RAYON\n30% NYLON\nEXCLUSIVE OF\nDECORATION\nMADE IN CHINA\nRN 103715\nTURN GARMENT\nINSIDE OUT\nHAND WASH COLD\nDO NOT BLEACH\nLAY FLAT TO DRY\nWARM IRON\nIF NEEDED\nDO NOT IRON ON\nDECORATION",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Rayon",
+          "pct": 70
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 30
+        }
+      ],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_medium",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

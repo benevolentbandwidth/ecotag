@@ -1,0 +1,62 @@
+{
+  "file": "cropped_tags/IMG_8575.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "Body/Corps:\n53%Cotton/Algod\u00f3n\n47%Polyester/Polyester\nRib/Costilla:\n49%Cotton/Algod\u00f3n\n49%Polyester/Polyester\n2%Spandex/Elasthanne\nEXCLUSIVE OF DECORATION\nEXCLUYENDO DECORATION\nRN 50369\nSTYLE 9920\nMade in Cambodia\nHecho en Camboya",
+      "country": "Cambodia",
+      "materials": [
+        {
+          "fiber": "Cotton",
+          "pct": 53
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 47
+        },
+        {
+          "fiber": "Cotton",
+          "pct": 49
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 49
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 2
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 6.08,
+      "breakdown": {
+        "materials": 5.19,
+        "manufacturing": 0.19,
+        "washing": 0.7,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "Cambodia",
+        "washes_lifetime": 100
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

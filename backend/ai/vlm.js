@@ -30,8 +30,8 @@ const USER_PROMPT =
   "First read ALL visible text on this clothing tag image, then extract the country, materials, and care instructions from it.";
 
 const DEFAULT_MODELS = {
-  google: "gemini-2.5-pro",
-  openai: "gpt-4o",
+  google: "gemini-pro-latest",
+  openai: "gpt-5-mini",
 };
 
 const SUPPORTED_PROVIDERS = new Set(["google", "openai"]);

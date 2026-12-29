@@ -1,0 +1,46 @@
+{
+  "file": "cropped_tags/IMG_8585.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "Made In China\nFabriqu\u00e9 En Chine\nHergestellt In China\nVervaardigd In China\n\u4e2d\u56fd\u88fd\nhecho en china\n100% Cashmere /Cachemire / Kaschmir / Kasmier / \u30ab\u30b7\u30df\u30e4 / cashmere\nExclusive Of Elastic /Sans \u00c9lastique / Ohne Gummizug / Behalve Elastiek / \u4f38\u7e2e\u7d20\u6750\u3092\u9664\u304f / excluyendo el el\u00e1stico\nHand Wash Cold Separately\nNon-Chlorine Bleach Only.\nReshape And Lay Flat To Dry\nIron On Lowest Setting.",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Cashmere",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 53.02,
+      "breakdown": {
+        "materials": 52.5,
+        "manufacturing": 0.18,
+        "washing": 0.18,
+        "drying": 0,
+        "ironing": 0.18,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "China",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

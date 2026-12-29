@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8567.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "80% SILK / SOIE\n20% NYLON\nCA#00445\nRN#85188\nMade in China",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Silk",
+          "pct": 80
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 20
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 2.97,
+      "breakdown": {
+        "materials": 2.45,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "China",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

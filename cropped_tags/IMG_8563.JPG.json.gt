@@ -1,0 +1,16 @@
+{
+  "file": "cropped_tags/IMG_8563.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "DRY CLEAN ONLY.\nNETTOYAGE À SEC SEULEMENT.\n\nMADE IN VIETNAM\nFABRIQUÉ AU VIETNAM",
+      "country": "Vietnam",
+      "materials": [],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": "dry_clean_only"
+      }
+    }
+  }
+}

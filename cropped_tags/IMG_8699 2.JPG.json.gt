@@ -1,0 +1,16 @@
+{
+  "file": "cropped_tags/IMG_8699 2.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MADE IN\nCHINA",
+      "country": "China",
+      "materials": [],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

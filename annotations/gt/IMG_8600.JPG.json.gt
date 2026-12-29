@@ -1,0 +1,21 @@
+{
+  "file": "cropped_tags/IMG_8600.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MATERIAL\n100%COTTON\nDRY CLEAN ONLY\nMADE IN VIET NAM",
+      "country": "Vietnam",
+      "materials": [
+        {
+          "fiber": "Cotton",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": "dry_clean_only"
+      }
+    }
+  }
+}

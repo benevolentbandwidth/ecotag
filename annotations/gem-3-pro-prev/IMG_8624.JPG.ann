@@ -1,0 +1,46 @@
+{
+  "file": "cropped_tags/IMG_8624.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "100% CASHMERE\n\nDRY CLEAN ONLY.\n\nMADE IN CHINA",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Cashmere",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": "dry_clean_only"
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 54.08,
+      "breakdown": {
+        "materials": 52.5,
+        "manufacturing": 0.18,
+        "washing": 0,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 1.4
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "China",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

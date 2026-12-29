@@ -1,0 +1,16 @@
+{
+  "ocr_text": "SHELL.\n100% POLYESTER\nLINING:\n100% POLYESTER\nETOFFE EXTERIEURE:\n100% POLYESTER\nDOUBLURE:\n100% POLYESTER\nTELA EXTERIOR:\n100% POLIESTER\nFORRO:\n100% POLIESTER\nMADE IN CHINA",
+  "country": "China",
+  "materials": [
+    {
+      "fiber": "Polyester",
+      "pct": 100
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

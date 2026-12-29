@@ -1,0 +1,16 @@
+{
+  "ocr_text": "100% Organic Cotton\nGLOBAL ORGANIC TEXTILE STANDARD\nGOTS\nOrganic\nCU 1245496\nMachine wash cold\nwith like colors. Tumble\ndry low. Do not bleach.\nMade in India",
+  "country": "India",
+  "materials": [
+    {
+      "fiber": "Organic Cotton",
+      "pct": 100
+    }
+  ],
+  "care": {
+    "washing": "machine_wash_cold",
+    "drying": "tumble_dry_low",
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

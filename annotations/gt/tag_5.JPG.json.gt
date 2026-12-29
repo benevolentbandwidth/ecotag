@@ -1,0 +1,16 @@
+{
+  "file": "cropped_tags/tag_5.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MACHINE WASH COLD WITH LIKE\nCOLOURS, DO NOT BLEACH,\nDRY FLAT, COOL IRON ONLY IF\nNEEDED, OR DRY CLEAN\nLAVER À LA MACHINE À L'EAU\nFROIDE AVEC COULEURS\nSEMBLABLES, NE PAS\nJAVELISER, SÉCHER À PLAT,\nREPASSAGE DOUX SI\nNÉCESSAIRE, OU NETTOYER À\nSEC\nMADE IN VIETNAM",
+      "country": "Vietnam",
+      "materials": [],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": "dry_clean"
+      }
+    }
+  }
+}

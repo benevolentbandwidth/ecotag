@@ -1,0 +1,25 @@
+{
+  "file": "cropped_tags/IMG_8708.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "99% RECYCLED POLYESTER / 1% SPANDEX\nMACHINE WASH COLD WITH LIKE COLORS. ONLY\nNON CHLORINE BLEACH IF NEEDED. TUMBLE DRY\nLOW. REMOVE PROMPTLY. COOL IRON IF NEEDED.",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 99
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 1
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

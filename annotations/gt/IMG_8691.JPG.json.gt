@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8691.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "SHELL: 95% NYLON / 5% SPANDEX\nLINING : 100% RECYCLED POLYESTER\nWASH INSIDE OUT. MACHINE WASH COLD SEPARATELY.\nGENTLE CYCLE. ONLY NON-CHLORINE BLEACH IF\nNEEDED. TUMBLE DRY LOW. REMOVE PROMPTLY. DO\nNOT IRON.\nRN17730 VN1989909",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Nylon",
+          "pct": 95
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 5
+        },
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "do_not_iron",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

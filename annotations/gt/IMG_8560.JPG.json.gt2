@@ -1,0 +1,20 @@
+{
+  "ocr_text": "STYLE# ISW1638\nRN# 142577\n70% RAYON\n30% POLYESTER\nMADE IN\nCHINA",
+  "country": "China",
+  "materials": [
+    {
+      "fiber": "Rayon",
+      "pct": 70
+    },
+    {
+      "fiber": "Polyester",
+      "pct": 30
+    }
+  ],
+  "care": {
+    "washing": "hand_wash_cold",
+    "drying": "lay_flat_to_dry",
+    "ironing": "iron_low",
+    "dry_cleaning": null
+  }
+}

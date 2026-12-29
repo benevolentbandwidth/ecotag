@@ -1,0 +1,24 @@
+{
+  "ocr_text": "61% RECYCLED POLYESTER / 35% RAYON / 4% SPANDEX\nEXCLUSIVE OF DECORATION\nMACHINE WASH COLD WITH LIKE COLORS\nGENTLE CYCLE\nONLY NON-CHLORINE BLEACH IF NEEDED\nTUMBLE DRY LOW, REMOVE PROMPTLY\nCOOL IRON IF NEEDED",
+  "country": null,
+  "materials": [
+    {
+      "fiber": "Recycled Polyester",
+      "pct": 61
+    },
+    {
+      "fiber": "Rayon",
+      "pct": 35
+    },
+    {
+      "fiber": "Spandex",
+      "pct": 4
+    }
+  ],
+  "care": {
+    "washing": "machine_wash_cold",
+    "drying": "tumble_dry_low",
+    "ironing": "iron_low",
+    "dry_cleaning": null
+  }
+}

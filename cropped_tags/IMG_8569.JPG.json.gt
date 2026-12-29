@@ -1,0 +1,25 @@
+{
+  "file": "cropped_tags/IMG_8569.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "57% VISCOSE, 43% POLYESTER\nEXCLUSIVE OF ELASTIC\n57% VISCOSE, 43% POLYESTER\nA L'EXCLUSION DE L'ELASTIQUE",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Viscose",
+          "pct": 57
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 43
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

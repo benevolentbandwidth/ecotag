@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8710.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "91% RECYCLED\nPOLYESTER/POLIÉSTER\nRECICLADO\n8% WOOL/LANA\n1% SPANDEX\nRN17730\nVN1989869\nMADE IN CAMBODIA /",
+      "country": "Cambodia",
+      "materials": [
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 91
+        },
+        {
+          "fiber": "Wool",
+          "pct": 8
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 1
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

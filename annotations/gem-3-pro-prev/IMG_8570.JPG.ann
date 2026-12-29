@@ -1,0 +1,58 @@
+{
+  "file": "cropped_tags/IMG_8570.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "48% VISCOSE, 31% POLYESTER,\n18% NYLON, 3% ELASTANE\n48% VISCOSE, 31% POLYESTER,\n18% NYLON, 3% \u00c9LASTHANNE\nCA 23725 RN 122354",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Viscose",
+          "pct": 48
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 31
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 18
+        },
+        {
+          "fiber": "Elastane",
+          "pct": 3
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 3.82,
+      "breakdown": {
+        "materials": 3.3,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

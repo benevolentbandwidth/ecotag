@@ -1,0 +1,20 @@
+{
+  "ocr_text": "SELF:\n100% COTTON\nLINING:\n100% POLYESTER\nMADE IN CHINA",
+  "country": "China",
+  "materials": [
+    {
+      "fiber": "Cotton",
+      "pct": 100
+    },
+    {
+      "fiber": "Polyester",
+      "pct": 100
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

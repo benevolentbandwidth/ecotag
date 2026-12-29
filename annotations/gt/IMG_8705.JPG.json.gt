@@ -1,0 +1,25 @@
+{
+  "file": "cropped_tags/IMG_8705.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "Made in Cambodia\nHecho en Camboya\n93% LYOCELL /\n7% SPANDEX\nEXCLUSIVE OF\nDECORATION\nMACHINE WASH\nCOLD SEPARATELY\nGENTLE CYCLE\nONLY\nNON-CHLORINE\nBLEACH IF NEEDED\nTUMBLE DRY LOW\nREMOVE PROMPTLY\nCOOL IRON IF\nNEEDED",
+      "country": "Cambodia",
+      "materials": [
+        {
+          "fiber": "Lyocell",
+          "pct": 93
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 7
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

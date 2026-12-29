@@ -1,0 +1,41 @@
+{
+  "file": "cropped_tags/IMG_8568.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "HAND WASH COLD, DO NOT BLEACH, RESHAPE WHILE DAMP, DRY FLAT, COOL IRON ONLY IF NEEDED, OR DRY CLEAN. LAVER \u00c0 LA MAIN \u00c0 L'EAU FROIDE, NE PAS JAVELISER, REMODELER PENDANT QUE L'ARTICLE EST ENCORE HUMIDE, S\u00c9CHER \u00c0 PLAT, REPASSAGE DOUX SI N\u00c9CESSAIRE, OU NETTOYER \u00c0 SEC.\n\nMADE IN CHINA\nFABRIQU\u00c9 EN CHINE",
+      "country": "China",
+      "materials": [],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": "dry_clean"
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 3.68,
+      "breakdown": {
+        "materials": 1.75,
+        "manufacturing": 0.18,
+        "washing": 0.18,
+        "drying": 0,
+        "ironing": 0.18,
+        "dry_cleaning": 1.4
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "China",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

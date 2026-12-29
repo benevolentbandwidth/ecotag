@@ -1,0 +1,24 @@
+{
+  "ocr_text": "63%Rayon//Rayón\nKunstseide/Raion\n32%Nylon//Nylon\nNylon/Nylon\n5%Spandex/Elastano\n/Elastan/Elastan\nMADE IN CHINA",
+  "country": "China",
+  "materials": [
+    {
+      "fiber": "Rayon",
+      "pct": 63
+    },
+    {
+      "fiber": "Nylon",
+      "pct": 32
+    },
+    {
+      "fiber": "Spandex",
+      "pct": 5
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

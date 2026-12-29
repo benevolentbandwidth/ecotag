@@ -1,0 +1,24 @@
+{
+  "ocr_text": "52% VISCOSE\n36% NYLON\n12% POLYESTER\nMACHINE WASH COLD\nWITH LIKE COLORS\nONLY NON-CHLORINE\nBLEACH WHEN NEEDED\nTUMBLE DRY LOW\nWARM IRON IF NECESSARY\nMADE IN CHINA",
+  "country": "China",
+  "materials": [
+    {
+      "fiber": "Viscose",
+      "pct": 52
+    },
+    {
+      "fiber": "Nylon",
+      "pct": 36
+    },
+    {
+      "fiber": "Polyester",
+      "pct": 12
+    }
+  ],
+  "care": {
+    "washing": "machine_wash_cold",
+    "drying": "tumble_dry_low",
+    "ironing": "iron_medium",
+    "dry_cleaning": null
+  }
+}

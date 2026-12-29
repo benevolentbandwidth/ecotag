@@ -1,0 +1,16 @@
+{
+  "ocr_text": "RN # 123722\n100% COTTON\nMACHINE WASH\nCOLD\nGENTLE CYCLE\nTUMBLE DRY LOW\nLIGHT IRON\nMADE IN USA\nM",
+  "country": "USA",
+  "materials": [
+    {
+      "fiber": "Cotton",
+      "pct": 100
+    }
+  ],
+  "care": {
+    "washing": "machine_wash_cold",
+    "drying": "tumble_dry_low",
+    "ironing": "iron_low",
+    "dry_cleaning": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "file": "cropped_tags/IMG_8592.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MADE IN VIETNAM\nRN 54023 / CA 17897\n■ US/GB: 100% MERINO EXTRA FINE WOOL\n30\nP\n1166\nMACHINE WASH COLD GENTLE CYCLE / CLOSE ALL FASTENERS BEFORE WASHING / WASH IN MESH BAG / USE MILD DETERGENT / WASH SEPARATELY / ONLY NON-CHLORINE BLEACH WHEN NEEDED / RESHAPE AND DRY FLAT / COOL IRON\nDISTRIBUIDO POR",
+      "country": "Vietnam",
+      "materials": [
+        {
+          "fiber": "Merino Extra Fine Wool",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_gentle",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": "dry_clean"
+      }
+    }
+  }
+}

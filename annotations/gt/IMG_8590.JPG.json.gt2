@@ -1,0 +1,28 @@
+{
+  "ocr_text": "MADE IN CAMBODIA.\nBODY: 80% COTTON / 20% POLYESTER.\nTRIM: 98% COTTON / 2% SPANDEX.\nEXCLUSIVE OF TRIMMING AND DECORATION.",
+  "country": "Cambodia",
+  "materials": [
+    {
+      "fiber": "Cotton",
+      "pct": 80
+    },
+    {
+      "fiber": "Polyester",
+      "pct": 20
+    },
+    {
+      "fiber": "Cotton",
+      "pct": 98
+    },
+    {
+      "fiber": "Spandex",
+      "pct": 2
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

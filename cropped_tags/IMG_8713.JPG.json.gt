@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8713.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "77% RECYCLED POLYESTER / 11% LYOCELL /\n12% SPANDEX MACHINE WASH COLD WITH\nLIKE COLORS. ONLY NON-CHLORINE BLEACH\nIF NEEDED. TUMBLE DRY LOW. REMOVE\nPROMPTLY. COOL IRON IF NEEDED. DO NOT\nIRON ON LABEL. RN17730 VN1068795\nMADE IN NICARAGUA",
+      "country": "Nicaragua",
+      "materials": [
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 77
+        },
+        {
+          "fiber": "Lyocell",
+          "pct": 11
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 12
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "file": "cropped_tags/tag_1.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "Made In Guatemala\nFabriqu\u00e9 Au Guatemala\nHergestellt In Guatemala\nVervaardigd In Guatemala\n\u30b0\u30a2\u30c6\u30de\u30e9\u88fd\nHecho En Guatemala\n\n100%Cotton/Coton/\nBaumwolle/Katoen/\u7dbf/\nAlgod\u00f3n",
+      "country": "Guatemala",
+      "materials": [
+        {
+          "fiber": "Cotton",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 2.15,
+      "breakdown": {
+        "materials": 1.75,
+        "manufacturing": 0.05,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "Guatemala",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

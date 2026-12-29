@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8564.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "Made in Bangladesh\nFabriqu\u00e9 en Bangladesh\nHecho en Bangladesh\n\nO/N 241102\nP/N 08797811\n\n40\n\nclevercare.info\n\nGB 70% VISCOSE. 30% POLYAMIDE.",
+      "country": "Bangladesh",
+      "materials": [
+        {
+          "fiber": "Viscose",
+          "pct": 70
+        },
+        {
+          "fiber": "Polyamide",
+          "pct": 30
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_warm",
+        "drying": "do_not_tumble_dry",
+        "ironing": "iron_medium",
+        "dry_cleaning": "dry_clean"
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 7.1,
+      "breakdown": {
+        "materials": 3.04,
+        "manufacturing": 0.21,
+        "washing": 2.1,
+        "drying": 0,
+        "ironing": 0.35,
+        "dry_cleaning": 1.4
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "Bangladesh",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ocr_text": "90% COTTON/ALGODÓN\n10% SPANDEX/SPANDEX\nEXCLUSIVE OF DECORATION\nNO INCLUYE LA DECORACION\nXXL\nMADE IN CAMBODIA",
+  "country": "Cambodia",
+  "materials": [
+    {
+      "fiber": "Cotton",
+      "pct": 90
+    },
+    {
+      "fiber": "Spandex",
+      "pct": 10
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

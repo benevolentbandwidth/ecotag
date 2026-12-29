@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8696.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "55% COTTON / 45% VISCOSE\nTURN GARMENT INSIDE OUT\nMACHINE WASH COLD WITH LIKE COLORS\nGENTLE CYCLE\nONLY NON-CHLORINE BLEACH IF NEEDED\nTUMBLE DRY LOW, COOL IRON IF NEEDED\nRN17730 VN1317080",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Cotton",
+          "pct": 55
+        },
+        {
+          "fiber": "Viscose",
+          "pct": 45
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 8.91,
+      "breakdown": {
+        "materials": 1.91,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 6.3,
+        "ironing": 0.18,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

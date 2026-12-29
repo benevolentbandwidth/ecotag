@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8714.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "SHELL: 100% NYLON\nLINING: 100% RECYCLED POLYESTER\nFILLING: 100% RECYCLED POLYESTER\nMACHINE WASH COLD WITH LIKE COLORS. GENTLE\nCYCLE. ONLY NON-CHLORINE BLEACH IF NEEDED.\nTUMBLE DRY LOW. REMOVE PROMPTLY. DO NOT IRON.\nDO NOT DRY CLEAN.",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Nylon",
+          "pct": 100
+        },
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 100
+        },
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "do_not_iron",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

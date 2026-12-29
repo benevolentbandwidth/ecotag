@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8626.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "51% RAYON\n28% POLYESTER\n21% NYLON\nCUT:3006281\nSTYLE\n3705499\nMADE IN CHINA\nCARE ON REVERSE",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Rayon",
+          "pct": 51
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 28
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 21
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

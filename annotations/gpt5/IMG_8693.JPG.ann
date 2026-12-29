@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8693.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "55% VISCOSE / 45% NYLON\nMACHINE WASH COLD WITH LIKE COLORS. GENTLE\nCYCLE. ONLY NON-CHLORINE BLEACH IF NEEDED. LAY\nFLAT TO DRY. WARM IRON IF NEEDED.\nRN17730 VN1268582",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Viscose",
+          "pct": 55
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 45
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_medium",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 4.39,
+      "breakdown": {
+        "materials": 3.52,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0.35,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

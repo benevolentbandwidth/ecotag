@@ -1,0 +1,58 @@
+{
+  "file": "cropped_tags/IMG_8712.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "77% RECYCLED POLYESTER / 11% NYLON / 8% WOOL / 4% SPANDEX\nTURN GARMENT INSIDE OUT\nMACHINE WASH COLD WITH LIKE COLORS, GENTLE CYCLE\nONLY NON-CHLORINE BLEACH IF NEEDED\nRESHAPE AND LAY FLAT TO DRY\nCOOL IRON IF NEEDED",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 77
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 11
+        },
+        {
+          "fiber": "Wool",
+          "pct": 8
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 4
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 3.07,
+      "breakdown": {
+        "materials": 2.37,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0.18,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

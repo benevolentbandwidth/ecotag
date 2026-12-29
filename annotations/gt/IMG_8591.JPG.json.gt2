@@ -1,0 +1,24 @@
+{
+  "ocr_text": "Made In Philippines\nFabriqué Aux Philippines\nHergestellt In Den Philippinen\nVervaardigd In De Filippijnen\nフィリピン製\nhecho en filipinas\n65% Polyester /Polyester /\nPolyester /Polyester /\nポリエステル /poliéster\n33% Viscose /Viscose /\nViskose /Viscose /\nレーヨン /viscosa\n2% Elastane /Élasthanne /\nElastan /Elastaan /\nポリウレタン /elastano\nMachine Wash Cold With Like\nColors. Non-Chlorine Bleach\nOnly. Tumble Dry Low. Iron\nOn Lowest Setting.",
+  "country": "Philippines",
+  "materials": [
+    {
+      "fiber": "Polyester",
+      "pct": 65
+    },
+    {
+      "fiber": "Viscose",
+      "pct": 33
+    },
+    {
+      "fiber": "Elastane",
+      "pct": 2
+    }
+  ],
+  "care": {
+    "washing": "machine_wash_cold",
+    "drying": "tumble_dry_low",
+    "ironing": "iron_low",
+    "dry_cleaning": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "file": "cropped_tags/IMG_8601.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "100% CASHMERE\nDRY CLEAN\nOR HAND WASH COLD\nDO NOT TWIST OR WRING\nDO NOT BLEACH\nRESHAPE AND LAY\nFLAT TO DRY\nWARM IRON IF NEEDED",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Cashmere",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_medium",
+        "dry_cleaning": "dry_clean"
+      }
+    }
+  }
+}

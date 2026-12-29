@@ -1,0 +1,25 @@
+{
+  "file": "cropped_tags/IMG_8625.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "80% RAYON/VISCOSE/VISCOSA\n20% NYLON/POLYAMIDE/NAILON\nS\nHAND WASH SEPARATELY\nIN COLD WATER\nDO NOT BLEACH\nLAY FLAT DO DRY\nIRON ON LOWEST\nSETTING AS NEEDED",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Rayon",
+          "pct": 80
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 20
+        }
+      ],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

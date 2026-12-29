@@ -1,0 +1,46 @@
+{
+  "file": "cropped_tags/IMG_8561.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "BODY: 100% POLYESTER\nLINING: 100% POLYESTER\nTRONC: 100% POLYESTER\nDOUBLURE: 100% POLYESTER\nCA 23725  RN 122354",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Polyester",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 3.85,
+      "breakdown": {
+        "materials": 3.33,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

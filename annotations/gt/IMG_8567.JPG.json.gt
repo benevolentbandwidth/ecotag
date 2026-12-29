@@ -1,0 +1,25 @@
+{
+  "file": "cropped_tags/IMG_8567.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "80% SILK / SOIE\n20% NYLON\nCA#00445\nRN#85188\nMade in China",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Silk",
+          "pct": 80
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 20
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

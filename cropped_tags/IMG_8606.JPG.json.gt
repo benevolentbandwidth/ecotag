@@ -1,0 +1,25 @@
+{
+  "file": "cropped_tags/IMG_8606.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "50% PIMA COTTON/\nCOTON PIMA\n50% MODAL/MODAL\nM/M\nMADE IN PERU\nFABRIQUÉ",
+      "country": "Peru",
+      "materials": [
+        {
+          "fiber": "Pima Cotton",
+          "pct": 50
+        },
+        {
+          "fiber": "Modal",
+          "pct": 50
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

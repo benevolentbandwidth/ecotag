@@ -1,0 +1,21 @@
+{
+  "file": "cropped_tags/IMG_8561.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "BODY: 100% POLYESTER\nLINING: 100% POLYESTER\nTRONC: 100% POLYESTER\nDOUBLURE: 100% POLYESTER\nCA 23725 RN 122354",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Polyester",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ocr_text": "50%MERINO WOOL /LAINEMÉRINOS 50%ACRYLIC/ACRYLIQUE RN#154138 MADE IN CHINA",
+  "country": "China",
+  "materials": [
+    {
+      "fiber": "Merino Wool",
+      "pct": 50
+    },
+    {
+      "fiber": "Acrylic",
+      "pct": 50
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

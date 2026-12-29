@@ -1,0 +1,28 @@
+{
+  "ocr_text": "58% RAYON\n24% POLYESTER\n13% METALLIC\n5% ELASTANE\n58% RAYONNE\n24% POLYESTER\n13% MÉTALLIQUE\n5% ELASTHANNE\n58% RAYÓN\n24% POLIÉSTER\n13% METÁLICO\n5% ELASTANO\nMADE IN TURKEY",
+  "country": "Turkey",
+  "materials": [
+    {
+      "fiber": "Rayon",
+      "pct": 58
+    },
+    {
+      "fiber": "Polyester",
+      "pct": 24
+    },
+    {
+      "fiber": "Metallic",
+      "pct": 13
+    },
+    {
+      "fiber": "Elastane",
+      "pct": 5
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

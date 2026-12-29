@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(VLM_PROVIDER=claude GOOGLE_GENERATIVE_AI_API_KEY= OPENAI_API_KEY= node -e \"import\\('./ai/vlm.js'\\).then\\(m => m.checkVLMStartupConfig\\(\\)\\)\")",
+      "Bash(VLM_PROVIDER=openai GOOGLE_GENERATIVE_AI_API_KEY= OPENAI_API_KEY= node -e \"import\\('./ai/vlm.js'\\).then\\(m => m.checkVLMStartupConfig\\(\\)\\)\")",
+      "Bash(VLM_PROVIDER=google GOOGLE_GENERATIVE_AI_API_KEY= OPENAI_API_KEY= node -e \"import\\('./ai/vlm.js'\\).then\\(m => m.checkVLMStartupConfig\\(\\)\\)\")",
+      "Bash(chmod +x /Users/craigpfeifer/code/ecotag/scripts/tag_all.sh)",
+      "Bash(env)",
+      "Bash(node -e \"import\\('./ai/vlm.js'\\).then\\(m => m.checkVLMStartupConfig\\(\\)\\)\")",
+      "Bash(python scripts/score_ground_truth.py --ground-truth-dir annotations/gt --ground-truth-suffix .json.gt --predictions-dir annotations/gpt5 --prediction-suffix .ann)"
+    ],
+    "additionalDirectories": [
+      "/tmp",
+      "/private/tmp"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "file": "cropped_tags/IMG_8579.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MACHINE WASH COLD WITH LIKE COLOURS, ONLY NON-CHLORINE BLEACH WHEN NEEDED, TUMBLE DRY LOW, COOL IRON ONLY IF NEEDED, DO NOT DRY CLEAN LAVER \u00c0 LA MACHINE \u00c0 L'EAU FROIDE AVEC COULEURS SEMBLABLES, UTILISER SEULEMENT UN JAVELLISANT SANS CHLORE AU BESOIN, S\u00c9CHER \u00c0 BASSE TEMP\u00c9RATURE, REPASSAGE DOUX SI N\u00c9CESSAIRE, NE PAS NETTOYER \u00c0 SEC MADE IN CHINA FABRIQUE",
+      "country": "China",
+      "materials": [],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 8.75,
+      "breakdown": {
+        "materials": 1.75,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 6.3,
+        "ironing": 0.18,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "China",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

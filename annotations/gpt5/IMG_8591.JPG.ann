@@ -1,0 +1,54 @@
+{
+  "file": "cropped_tags/IMG_8591.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "Made In Philippines\nFabriqu\u00e9 Aux Philippines\nHergestellt In Den Philippinen\nVervaardigd In De Filippijnen\n\u30d5\u30a3\u30ea\u30d4\u30f3\u88fd\nhecho en filipinas\n\n65% Polyester /Polyester /\nPolyester /Polyester /\n\u30dd\u30ea\u30a8\u30b9\u30c6\u30eb / poli\u00e9ster\n\n33% Viscose / Viscose /\nViskose Niscose /\n\u30ec\u30fc\u30e8\u30f3 /viscosa\n\n2% Elastane /Elasthanne /\nElastan /Elastaan /\n\u30dd\u30ea\u30a6\u30ec\u30bf\u30f3 / elastano\n\nMachine Wash Cold With Like\nColors. Non-Chlorine Bleach\nOnly. Tumble Dry Low. Iron\nOn Lowest Setting.",
+      "country": "Philippines",
+      "materials": [
+        {
+          "fiber": "Polyester",
+          "pct": 65
+        },
+        {
+          "fiber": "Viscose",
+          "pct": 33
+        },
+        {
+          "fiber": "Elastane",
+          "pct": 2
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 10.05,
+      "breakdown": {
+        "materials": 3.06,
+        "manufacturing": 0.16,
+        "washing": 0.35,
+        "drying": 6.3,
+        "ironing": 0.18,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "Philippines",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

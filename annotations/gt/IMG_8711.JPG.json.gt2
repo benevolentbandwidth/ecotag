@@ -1,0 +1,16 @@
+{
+  "ocr_text": "100% COTTON (5% RECYCLED COTTON)\nEXCLUSIVE OF DECORATION\nMACHINE WASH COLD SEPARATELY. GENTLE CYCLE.\nONLY NON-CHLORINE BLEACH IF NEEDED. TUMBLE\nDRY LOW. REMOVE PROMPTLY. WARM IRON IF\nNEEDED.",
+  "country": null,
+  "materials": [
+    {
+      "fiber": "Cotton",
+      "pct": 100
+    }
+  ],
+  "care": {
+    "washing": "machine_wash_cold",
+    "drying": "tumble_dry_low",
+    "ironing": "iron_medium",
+    "dry_cleaning": null
+  }
+}

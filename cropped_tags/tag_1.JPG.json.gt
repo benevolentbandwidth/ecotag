@@ -1,0 +1,21 @@
+{
+  "file": "cropped_tags/tag_1.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "Made In Guatemala\nFabriqué Au Guatemala\nHergestellt In Guatemala\nVervaardigd In Guatemala\nグアテマラ製\nHecho En Guatemala\n100%Cotton/Coton/\nBaumwolle/Katoen/綿/\nAlgodón",
+      "country": "Guatemala",
+      "materials": [
+        {
+          "fiber": "Cotton",
+          "pct": 100
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

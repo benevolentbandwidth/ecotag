@@ -1,0 +1,54 @@
+{
+  "file": "cropped_tags/IMG_8614.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "US MADE IN CHINA\nCA FABRIQU\u00c9 EN CHINE\nMX HECHO EN CHINA\nUS 52%VISCOSE\n28%POLYESTER 20%NYLON\nEXCLUSIVE OF TRIMS\nCA 52% VISCOSE\n28% POLYESTER 20% NYLON\nHORS GARNITURES\nMX 52% VISCOSA\n28% POLI\u00c9STER 20% NYLON\nEXCLUYENDO ADORNOS\nUS HAND WASH SEPARATELY\nIN COLD WATER, DO NOT\nBLEACH, LAY FLAT TO DRY,\nDO NOT IRON",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Viscose",
+          "pct": 52
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 28
+        },
+        {
+          "fiber": "Nylon",
+          "pct": 20
+        }
+      ],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "do_not_iron",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 3.42,
+      "breakdown": {
+        "materials": 3.07,
+        "manufacturing": 0.18,
+        "washing": 0.18,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "China",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

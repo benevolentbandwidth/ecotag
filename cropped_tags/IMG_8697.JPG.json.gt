@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8697.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "90% RECYCLED POLYESTER / 8% WOOL / 2% SPANDEX\nMACHINE WASH COLD WITH LIKE COLORS\nGENTLE CYCLE\nONLY NON-CHLORINE BLEACH IF NEEDED\nLAY FLAT TO DRY\nWARM IRON IF NEEDED\nRN17730 VN1268582",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 90
+        },
+        {
+          "fiber": "Wool",
+          "pct": 8
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 2
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_medium",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "file": "cropped_tags/IMG_8584.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "BODY: 55% MERINO WOOL, 25%\nRECYCLED NYLON, 20% COTTON\nRIB TRIM: 52% MERINO WOOL,\n28% RECYCLED NYLON, 19%\nCOTTON, 1% ELASTANE\nCORPS: 55% LAINE M\u00c9RINOS, 25%\nNYLON RECYCL\u00c9, 20% COTON\nGARNITURE C\u00d4TEL\u00c9E: 52% LAINE\nM\u00c9RINOS, 28% NYLON RECYCL\u00c9,\n19% COTON, 1% \u00c9LASTHANNE\nCA 23725 RN 122354",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Merino Wool",
+          "pct": 55
+        },
+        {
+          "fiber": "Recycled Nylon",
+          "pct": 25
+        },
+        {
+          "fiber": "Cotton",
+          "pct": 20
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 2.28,
+      "breakdown": {
+        "materials": 1.75,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

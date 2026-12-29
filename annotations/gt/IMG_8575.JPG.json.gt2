@@ -1,0 +1,32 @@
+{
+  "ocr_text": "Body/Corps:\n53%Cotton/Algodón\n47%Polyester/Polyester\nRib/Costilla:\n49%Cotton/Algodón\n49%Polyester/Polyester\n2%Spandex/Elasthanne\nEXCLUSIVE OF DECORATION\nEXCLUYENDO DECORATION\nRN 50369\nSTYLE 9920\nMade in Cambodia\nHecho en Camboya",
+  "country": "Cambodia",
+  "materials": [
+    {
+      "fiber": "Cotton",
+      "pct": 53
+    },
+    {
+      "fiber": "Polyester",
+      "pct": 47
+    },
+    {
+      "fiber": "Cotton",
+      "pct": 49
+    },
+    {
+      "fiber": "Polyester",
+      "pct": 49
+    },
+    {
+      "fiber": "Spandex",
+      "pct": 2
+    }
+  ],
+  "care": {
+    "washing": null,
+    "drying": null,
+    "ironing": null,
+    "dry_cleaning": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8621.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MADE IN CHINA\n73% ACRYLIC\n24% POLYESTER\n3% SPANDEX\n\nHAND WASH COLD\nSEPARATELY\nUSE ONLY NON-CHLORINE\nBLEACH IF NEEDED\nRESHAPE AND\nLAY FLAT TO DRY\nUSE LOW IRON\nIF NECESSARY",
+      "country": "CHINA",
+      "materials": [
+        {
+          "fiber": "Acrylic",
+          "pct": 73
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 24
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 3
+        }
+      ],
+      "care": {
+        "washing": "hand_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    }
+  }
+}

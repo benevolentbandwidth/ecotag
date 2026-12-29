@@ -1,0 +1,11 @@
+{
+  "ocr_text": "HAND WASH COLD\nWITH LIKE COLORS\nLAY FLAT TO DRY\nDO NOT BLEACH\nDO NOT TUMBLE\nCOOL IRON IF NEEDED\nRN# 155730\nMADE IN CHINA",
+  "country": "China",
+  "materials": [],
+  "care": {
+    "washing": "hand_wash_cold",
+    "drying": "lay_flat_to_dry",
+    "ironing": "iron_low",
+    "dry_cleaning": null
+  }
+}

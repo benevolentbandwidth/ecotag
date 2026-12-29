@@ -1,0 +1,16 @@
+{
+  "file": "cropped_tags/IMG_8706.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "MADE IN VIETNAM",
+      "country": "Vietnam",
+      "materials": [],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8593.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "50%MERINO WOOL\n/LAINEM\u00c9RINOS\n50%ACRYLIC/ACRYLIQUE\nRN#154138\nMADE IN CHINA",
+      "country": "China",
+      "materials": [
+        {
+          "fiber": "Merino Wool",
+          "pct": 50
+        },
+        {
+          "fiber": "Acrylic",
+          "pct": 50
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 3.68,
+      "breakdown": {
+        "materials": 3.15,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "China",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

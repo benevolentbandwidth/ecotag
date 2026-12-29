@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8700.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "91% RECYCLED POLYESTER / 9% SPANDEX\nMACHINE WASH COLD WITH LIKE COLORS, GENTLE\nCYCLE. ONLY NON CHLORINE BLEACH IF NEEDED,\nTUMBLE DRY LOW. REMOVE PROMPTLY.\nCOOL IRON IF NEEDED. DO NOT IRON ON LABEL.\nRN17730 VN1068795",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Recycled Polyester",
+          "pct": 91
+        },
+        {
+          "fiber": "Spandex",
+          "pct": 9
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "tumble_dry_low",
+        "ironing": "iron_low",
+        "dry_cleaning": null
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 8.9,
+      "breakdown": {
+        "materials": 1.9,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 6.3,
+        "ironing": 0.18,
+        "dry_cleaning": 0
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

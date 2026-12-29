@@ -1,0 +1,50 @@
+{
+  "file": "cropped_tags/IMG_8618.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "70% RAYON\n30% POLYESTER\nRN 165979\nMACHINE WASH\nCOLD\n\nGENTLE CYCLE\nWITH LIKE COLORS\nDO NOT BLEACH\nRESHAPE AND\nDRY FLAT\nCOOL IRON\nIF NEEDED\nOR DRY CLEAN",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Rayon",
+          "pct": 70
+        },
+        {
+          "fiber": "Polyester",
+          "pct": 30
+        }
+      ],
+      "care": {
+        "washing": "machine_wash_cold",
+        "drying": "lay_flat_to_dry",
+        "ironing": "iron_low",
+        "dry_cleaning": "dry_clean"
+      }
+    },
+    "emissions": {
+      "total_kgco2e": 4.32,
+      "breakdown": {
+        "materials": 2.22,
+        "manufacturing": 0.18,
+        "washing": 0.35,
+        "drying": 0,
+        "ironing": 0.18,
+        "dry_cleaning": 1.4
+      },
+      "assumptions": {
+        "weight_kg": 0.35,
+        "origin": "unknown",
+        "washes_lifetime": 50
+      }
+    },
+    "benchmark_kgco2e": 10.95,
+    "benchmark_breakdown": {
+      "materials": 2.38,
+      "manufacturing": 0.18,
+      "washing": 2.1,
+      "drying": 6.3,
+      "ironing": 0,
+      "dry_cleaning": 0
+    }
+  }
+}

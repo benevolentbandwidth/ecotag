@@ -1,0 +1,29 @@
+{
+  "file": "cropped_tags/IMG_8584.JPG",
+  "result": {
+    "parsed": {
+      "ocr_text": "BODY: 55% MERINO WOOL, 25%\nRECYCLED NYLON, 20% COTTON\nRIB TRIM: 52% MERINO WOOL,\n28% RECYCLED NYLON, 19%\nCOTTON, 1% ELASTANE\nCORPS: 55% LAINE MÉRINOS, 25%\nNYLON RECYCLÉ, 20% COTON\nGARNITURE CÔTELÉE: 52% LAINE\nMÉRINOS, 28% NYLON RECYCLÉ,\n19% COTON, 1% ÉLASTHANNE\nCA 23725 RN 122354",
+      "country": null,
+      "materials": [
+        {
+          "fiber": "Merino Wool",
+          "pct": 55
+        },
+        {
+          "fiber": "Recycled Nylon",
+          "pct": 25
+        },
+        {
+          "fiber": "Cotton",
+          "pct": 20
+        }
+      ],
+      "care": {
+        "washing": null,
+        "drying": null,
+        "ironing": null,
+        "dry_cleaning": null
+      }
+    }
+  }
+}
