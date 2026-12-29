@@ -76,17 +76,39 @@ def empty_parsed() -> dict[str, Any]:
     }
 
 
+def find_parsed(payload: Any) -> dict[str, Any] | None:
+    """Recursively search for a "parsed" key and return its children, if any.
+
+    Returns the value of the first "parsed" key found (depth-first) when it is a
+    dict, or ``None`` if no usable "parsed" key exists anywhere in the payload.
+    """
+    if isinstance(payload, dict):
+        if "parsed" in payload and isinstance(payload["parsed"], dict):
+            return payload["parsed"]
+        for value in payload.values():
+            found = find_parsed(value)
+            if found is not None:
+                return found
+    elif isinstance(payload, list):
+        for item in payload:
+            found = find_parsed(item)
+            if found is not None:
+                return found
+    return None
+
+
 def extract_parsed(payload: Any) -> dict[str, Any]:
-    """Accept direct parsed JSON, API responses, tag.py rows, and error bodies."""
+    """Accept direct parsed JSON, API responses, tag.py rows, and error bodies.
+
+    If a "parsed" key is found anywhere in the payload, use its children for
+    scoring. Otherwise score the payload's own elements as normal.
+    """
     if not isinstance(payload, dict):
         return empty_parsed()
 
-    if "result" in payload:
-        return extract_parsed(payload["result"])
-
-    if "parsed" in payload:
-        parsed = payload["parsed"]
-        return parsed if isinstance(parsed, dict) else empty_parsed()
+    parsed = find_parsed(payload)
+    if parsed is not None:
+        return parsed
 
     if "error" in payload:
         return empty_parsed()
